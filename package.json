@@ -1,0 +1,15 @@
+{
+  "name": "hello-devops",
+  "version": "1.0.0",
+  "description": "Egyszerű DevOps beadandó példa Node.js-sel és Dockerrel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "npm install"
+  },
+  "author": "Tamas",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
